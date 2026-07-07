@@ -8,6 +8,10 @@ An analysis of whether unemployment outcomes for young workers (ages 16–19)
 differ significantly from those of young adults (ages 20–24) across U.S. states,
 and how state minimum wage levels relate to youth unemployment.
 
+**Skills demonstrated:** hypothesis testing (two-sample t-test), simple
+linear regression, descriptive statistics, data visualization, interpreting
+statistical significance and effect size for a policy question.
+
 ## Data
 
 State-level minimum wage and unemployment rate data from the U.S. Bureau of
